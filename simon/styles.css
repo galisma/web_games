@@ -1,0 +1,40 @@
+* {
+	box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+	background-color: hsl(0, 0%, 10%);
+}
+
+.container {
+    height: auto;
+    width: min(50%, 70vh);
+    aspect-ratio: 1/1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2%;
+}
+
+.container div {
+    border-radius: 8%;
+}
+
+#green {
+    background-color: hsl(120, 100%, 20%);
+}
+#blue {
+    background-color: hsl(240, 100%, 20%);
+}
+#yellow {
+    background-color: hsl(60, 100%, 20%);
+}
+#red {
+    background-color: hsl(0, 100%, 20%);
+}
+
